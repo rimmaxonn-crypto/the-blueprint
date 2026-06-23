@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Narimatova Rimajon, an aspiring Software Engineer and Frontend Developer.">
+    <title>Narimatova Rimajon | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            color: var(--accent-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        .section {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 1px solid #334155;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .skills-list, .lang-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li, .lang-list li {
+            background-color: #334155;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        /* Tillarni ajratib ko'rsatish uchun dizayn */
+        .lang-list li {
+            background-color: #1e293b;
+            border: 1px solid var(--accent-color);
+        }
+        .contact-links a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        .contact-links a:hover {
+            text-decoration: underline;
+            color: #7dd3fc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Narimatova Rimajon</h1>
+            <p class="subtitle">Aspiring Software Engineer | Frontend Developer</p>
+        </header>
+
+        <main>
+            <section class="section" aria-labelledby="about-heading">
+                <h2 id="about-heading">About Me</h2>
+                <p>Hello! I am an ambitious and strategic-minded individual pursuing a career in Software Engineering. I focus on efficiency, constant self-analysis, and building high-quality practical tech solutions. I believe in discipline and hard work to achieve maximum results in global tech spaces.</p>
+            </section>
+
+            <section class="section" aria-labelledby="skills-heading">
+                <h2 id="skills-heading">Technical Skills</h2>
+                <ul class="skills-list">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript (Basic)</li>
+                    <li>Git & GitHub</li>
+                    <li>Strategic Problem Solving</li>
+                </ul>
+            </section>
+
+            <section class="section" aria-labelledby="lang-heading">
+                <h2 id="lang-heading">Language & Competences</h2>
+                <ul class="lang-list">
+                    <li><strong>Uzbek:</strong> Native</li>
+                    <li><strong>English:</strong> Advanced Communication</li>
+                </ul>
+            </section>
+
+            <section class="section" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Connect With Me</h2>
+                <nav class="contact-links" aria-label="Social links">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+                    <a href="https://t.me/SizningUsername" target="_blank" rel="noopener noreferrer">Telegram</a>
+                </nav>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
